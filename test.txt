@@ -1,0 +1,3 @@
+C - Claude는 언제나 든든한 도우미
+R - README도 척척 작성하고
+A - Agent로 git까지 뚝딱 해결!
