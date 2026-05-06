@@ -5,3 +5,7 @@
 ## 사용 파일
 
 - `README.md` 파일만 사용합니다.
+
+## 커밋 컨벤션
+
+커밋 메시지 작성 규칙은 [COMMIT_CONVENTION.md](COMMIT_CONVENTION.md)를 참고하세요.
